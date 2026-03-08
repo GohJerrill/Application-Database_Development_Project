@@ -1,0 +1,980 @@
+body{
+    background-color: #efecdd;
+}
+
+header{
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.6s ease-in-out;
+    padding:-1px 0px;
+    background-color: #15df8e;
+    position: relative;
+    box-sizing: border-box; 
+    text-wrap: nowrap;
+
+}
+
+header.sticky{
+    padding:1px 70px;
+    position: fixed;
+    top: 0; 
+    left: 0;
+    z-index: 1000; 
+    
+}
+
+header img{
+    margin-top: -1vh;
+    margin-left: 5vh;
+    position: relative;
+    width:125px;
+    height:125px;
+}
+
+header ul{
+    position: relative;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header ul .BRUH{
+    margin-right: 3vh;
+    position:relative;
+    list-style: none;
+    display: inline-block;
+
+}
+
+header ul .BRUH::after{
+    content:"";
+    height:5px;
+    width:0;
+    background: #e0be15;
+    position: absolute;
+    left:5px;
+    bottom:-5px;
+    transition: 0.9s;
+}
+
+header ul .BRUH:hover::after{
+    width:50%
+}
+
+header ul .BRUH a{
+    position:relative;
+    margin: 0 15px;
+    text-decoration: none;
+    color:white;
+    letter-spacing: 2px;
+    font-family: Bungee;
+    font-size: 18px;
+    transition: 0.5s;
+}
+
+.Profile_Dropdown {
+    position: relative;
+    width: fit-content;
+    z-index: 999; /* Ensures the dropdown area is prioritized */
+}
+
+.Profile_Dropdown_List {
+    position: absolute;
+    top: 70px;
+    width: 100%;
+    right: 0;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    box-shadow: 0 1.5rem 3rem -0.75rem black;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.3s ease; /* Smooth transition */
+    list-style: none;
+    z-index: 9999; /* Ensure visibility */
+}
+
+
+
+
+.Profile_Dropdown_List.Active {
+    max-height: 500px;
+    opacity: 1; 
+}
+
+
+
+
+.DropDown_Item{
+    padding: 1rem 0 -0.5rem 1rem;
+}
+
+
+.DropDown_Item a{
+    display:flex;
+    align-items: center;
+    text-decoration: none;
+    font-family: Bungee;
+}
+
+.DropDown_Item a p{
+    font-size: 1rem;
+    font-weight: 500;
+    color:black;
+}
+
+.DropDown_Item a i{
+    margin-right: 0.8rem;
+    font-size: 1.1rem;
+    width:2.3rem;
+    height:2.3rem;
+    background-color: #df1f15;
+    color:white;
+    line-height:2.3rem;
+    text-align: center;
+    border-radius: 50%;
+    margin-left: -7.5rem;
+}
+
+.DropDown_Item a #Gears{
+    margin-right: 0.8rem;
+    font-size: 1.1rem;
+    width:2.3rem;
+    height:2.3rem;
+    background-color: #16ba55;
+    color:white;
+    line-height:2.3rem; 
+    text-align: center;
+    border-radius: 50%;
+    margin-left: -7.5rem;
+}
+
+.Profile__Dropdown_button{
+    display:flex;
+    margin-right: 1.5rem;
+    letter-spacing: 2px;
+    padding:0.1rem;
+    width:155px;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 1rem;
+    font-family: Bungee;
+    font-size: 18px;
+    color:white;
+    border-radius: 40px;
+    border:3px solid #e0be15;
+    cursor:pointer
+
+}
+
+.Profile_Image{
+    width:3rem;
+    height:3rem;
+    border-radius: 50%;
+    background: url("Admin.png");
+    background-size: cover; 
+}
+
+section{
+    padding: 2rem 3%
+}
+
+.Home{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+
+.Home .Image_Slider{
+    flex: 40rem;
+    padding-top: 1rem;
+
+}
+
+.Home .Image_Slider img{
+    width:40rem;
+    height:30rem;
+    border-radius: 35px;
+    
+} 
+
+.Home .Content{
+    flex: 40rem;
+    margin-left: 5rem;
+}
+
+.Content span{
+    font-family: Russo One;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 500;
+    color:black;
+
+}
+
+.Content h3{
+    margin-top: 0rem;
+    margin-bottom: 3rem;
+    font-family: Bungee;
+    font-size: 70px;
+    font-weight: bolder;
+    background: linear-gradient(90deg,#c7ac24,#15df8e,#E05915);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 5px;
+}
+
+.Btn{
+    font-size: 20px;
+    background: none;
+    border:3px solid #15df8e;
+    border-radius: 50px;
+    color: aliceblue;
+    text-decoration: none;
+    font-family: Bungee;
+    padding:10px 25px;
+    cursor: pointer;
+    transition: color 0.4s linear;
+    position: relative;
+    color: black;
+}
+
+
+
+.Btn:hover{
+    color: white;
+    box-shadow: 1px 1px 25px 1px #15df8e;
+}
+
+.Btn::before{
+    content: "";
+    border-radius: 50px;
+    position:absolute;
+    left:0;
+    top: 0;
+    width: 100%;
+    height:100%;
+    background: #15df8e;
+    z-index: -1;
+    transition: transform 0.5s;
+    transform-origin: 0 0;
+    transition-timing-function: cubic-bezier(1.5, 5, 5, 1.5);
+}
+
+.btn1::before{
+    transform: scaleX(0);
+}
+
+.btn1:hover::before{
+    transform: scaleX(1);
+}
+
+/* ============================== */
+
+.About_Us{
+    background-color: #DDE0EF;
+    border-radius: 20px;
+    height:32rem;
+
+}
+.About_Us .Box_Container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,13.6rem);
+    align-items: flex-start;
+    justify-content: center;
+    gap:5rem;
+}
+
+.About_Us .Heading{
+    margin-top: -3rem;
+    margin-bottom: 5rem;
+    font-family: Bungee;
+    font-size: 40px;
+    font-weight: 200;
+    font-style: italic;
+    margin-left: 28rem;
+    background: linear-gradient(90deg,#c7ac24,#15df8e,#E05915);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/*
+.Box_Container .Box{
+    border: 2px solid red;
+    width:15rem;
+    height:20rem;
+} */
+
+.Box h2{
+    font-family: Russo One;
+    font-weight: 500;
+    color:black;
+    text-align: center;
+}
+
+.Box p{
+    font-family: poppins;
+    font-weight: 300;
+    color:black;
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.Box img{
+    width:125px;
+    height:125px;
+    margin-left: 2.6rem;
+}
+
+/* ================================================================== */
+
+.Card_BRO{
+    background-color: #ECDDEF;
+    border-radius: 20px;
+}
+
+.Card_BRO .START{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    font-family: Bungee;
+    font-size: 50px;
+    font-weight: 200;
+    font-style: italic;
+    margin-left: 27rem;
+    background: linear-gradient(90deg,#c7ac24,#15df8e,#E05915);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.Card_List .Card_Item{
+    display:block;
+    background: #fff;
+    border-radius: 12px;
+    padding:7px;
+    list-style: none;
+    height:510px;
+    width:400px;
+    margin-left: -24px;
+    overflow: hidden;
+}
+
+
+.Card_Item .See_More{
+    width: 240px;
+    height:240px;
+    margin-left: 4rem;
+    margin-top: 6rem;
+    margin-bottom: 1rem;
+
+}
+
+.Card_Item .Add{
+    width: 200px;
+    height:200px;
+    margin-left: 6rem;
+    margin-top: 3rem;
+    margin-bottom: 4rem;
+
+}
+
+
+.Card_Item img{
+    width: 300px;
+    height:200px;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-left: 3.4rem;
+    margin-top: 1rem;
+
+}
+
+.Card_Item .badge{
+    background-color: #d30ad3;
+    margin: 16 0 18px;
+    padding: 5px 11px; 
+    color:white;
+    font-size: 11px;
+    font-weight: 500;
+    font-family: Poppins;
+    width: fit-content;
+    border-radius: 20px;
+}
+
+.Card_Item .badge_HSS{
+    background-color: #f87400;
+    margin: 16 0 18px;
+    padding: 5px 11px; 
+    color:white;
+    font-size: 11px;
+    font-weight: 500;
+    font-family: Poppins;
+    width: fit-content;
+    border-radius: 20px;
+
+}
+
+.Card_Item .badge_IIT{
+    background-color: #0977ed;
+    margin: 16 0 18px;
+    padding: 5px 11px; 
+    color:white;
+    font-size: 11px;
+    font-weight: 500;
+    font-family: Poppins;
+    width: fit-content;
+    border-radius: 20px;
+
+}
+
+.Card_Item .badge_Business{
+    background-color: #c8960c;
+    margin: 16 0 18px;
+    padding: 5px 11px; 
+    color:white;
+    font-size: 11px;
+    font-weight: 500;
+    font-family: Poppins;
+    width: fit-content;
+    border-radius: 20px;
+
+}
+
+.Card_Item .badge_Science{
+    background-color: #0dc651;
+    margin: 16 0 18px;
+    padding: 5px 11px; 
+    color:white;
+    font-size: 11px;
+    font-weight: 500;
+    font-family: Poppins;
+    width: fit-content;
+    border-radius: 20px;
+
+}
+
+.Card_Item .badge_Design{
+    background-color: rgb(15, 197, 197);
+    margin: 16 0 18px;
+    padding: 5px 11px; 
+    color:white;
+    font-size: 11px;
+    font-weight: 500;
+    font-family: Poppins;
+    width: fit-content;
+    border-radius: 20px;
+
+}
+
+
+.BADGE_LOCATION{
+    display:flex;
+    gap:1rem;
+    justify-content: center;
+    margin-top: -1rem;
+
+}
+
+.Payment_Method{
+    display:flex;
+    gap:1rem;
+    justify-content: center;
+    margin-top: -1rem;
+}
+
+.Payment_Method .Payment{
+    background-color: #60639F;
+
+}
+
+.Card_Item .Title{
+    font-family: Bungee;
+    font-size: 26px;
+    font-style: italic;
+    text-align: center;
+    width:100%;
+    margin-top:1rem;
+}
+
+.Card_Item .Card_Description{
+    font-family: Poppins;
+    font-size: 15px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 2rem;
+    margin-top: 0.4rem;
+}
+
+
+.Button_Add{
+    font-size: 20px;
+    background: none;
+    border:3px solid #15df8e;
+    border-radius: 50px;
+    color: aliceblue;
+    text-decoration: none;
+    font-family: Bungee;
+    padding:10px 25px;
+    cursor: pointer;
+    transition: color 0.4s linear;
+    position: relative;
+    color: black;
+    z-index: 2;
+    margin-left: 7rem;
+
+}
+
+.Button_Add:hover{
+    color: white;
+    box-shadow: 1px 1px 25px 1px #15df8e;
+
+}
+
+.Button_Add::before{
+    content: "";
+    border-radius: 50px;
+    position:absolute;
+    left:0;
+    top: 0;
+    width: 100%;
+    height:100%;
+    background: #15df8e;
+    z-index: -1;
+    transition: transform 0.5s;
+    transform-origin: 0 0;
+    transition-timing-function: cubic-bezier(1.5, 5, 5, 1.5);
+}
+
+
+
+.Button{
+    font-size: 20px;
+    background: none;
+    border:3px solid #15df8e;
+    border-radius: 50px;
+    color: aliceblue;
+    text-decoration: none;
+    font-family: Bungee;
+    padding:10px 25px;
+    cursor: pointer;
+    transition: color 0.4s linear;
+    position: relative;
+    color: black;
+    z-index: 2;
+    margin-left: 6rem;
+}
+
+.Button:hover{
+    color: white;
+    box-shadow: 1px 1px 25px 1px #15df8e;
+
+}
+
+.Button::before{
+    content: "";
+    border-radius: 50px;
+    position:absolute;
+    left:0;
+    top: 0;
+    width: 100%;
+    height:100%;
+    background: #15df8e;
+    z-index: -1;
+    transition: transform 0.5s;
+    transform-origin: 0 0;
+    transition-timing-function: cubic-bezier(1.5, 5, 5, 1.5);
+}
+
+.Card::before{
+    transform: scaleX(0);
+}
+
+.Card:hover::before{
+    transform: scaleX(1);
+}
+
+.Card_Wrapper{
+    max-width: 100%;
+    margin: 0 60px 35px;
+    padding: 10px 10px;
+    overflow: hidden;
+    margin-top: -2rem;
+
+}
+
+
+
+.Card_Wrapper .swiper-pagination-bullet {
+    background:#15df8e;
+    height:17px;
+    width:17px;
+    opacity: 0.7;
+}
+
+.Card_Wrapper .swiper-pagination-bullet:active {
+    opacity: 1;
+}
+
+/* ================================================================== */
+
+.Companies{
+    background: #DDE0EF;
+    border-radius: 20px;
+}
+
+.Companies .Companies_Box_Container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,11rem);
+    align-items: flex-start;
+    justify-content: center;
+    gap:7rem;
+}
+
+.Companies .Companies_Heading{
+    margin-top: -3rem;
+    margin-bottom: 2rem;
+    font-family: Bungee;
+    font-size: 40px;
+    font-weight: 200;
+    font-style: italic;
+    margin-left: 18rem;
+    background: linear-gradient(90deg,#c7ac24,#15df8e,#E05915);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.Companies_Box_Container .Companies_Box{
+    border: 3px solid black;
+    border-radius: 20px;
+    background-color:#f3eeee;
+    box-shadow: 0 10px 10px #00000033;
+    justify-content: center;
+    width:16rem;
+    height:11rem;
+    margin-left: -1.5rem;
+    transition: 0.5s ease-in-out;
+} 
+
+.Companies_Box_Container .Companies_Box:hover{
+    transform: scale(1.10);
+}
+
+.Companies_Box img{
+    width:200px;
+    height:140px;
+    padding:15px;
+    margin-left: 9px;
+}
+
+/* ======================================================== */
+
+.product .heading{
+    margin-top: -0.5rem;
+    margin-bottom: 2rem;
+    font-family: Bungee;
+    font-size: 50px;
+    font-weight: 200;
+    font-style: italic;
+    margin-left: 29rem;
+    background: linear-gradient(90deg,#c7ac24,#15df8e,#E05915);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.product .box_container{
+    display:flex;
+    flex-wrap: wrap;
+    gap:1rem;
+}
+
+.product .box_container .box{
+    flex: 1 1 20rem;
+    text-align: center;
+    border:3px solid black;
+    border-radius: 2.5rem;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 12px 12px 2px 1px #00000033;
+}
+
+.product .box_container .box img{
+    margin-top: 10px;
+    height: 180px;
+    width:240px;
+}
+
+.product .box_container .box .special{
+    height: 180px;
+    width:185px;
+}
+
+
+.product .box_container .box .icons a{
+    margin-left: 10px;
+    text-decoration: none;
+    display:block;
+    height:3rem;
+    width:3rem;
+    line-height: 3rem;
+    font-size: 1.4rem;
+    color:white;
+    background-color: #15df8e;
+    border-radius: 50%;
+    margin-top: .7rem;
+    transition: 0.5s ease-in-out;
+}
+
+.product .box_container .box .icons a:hover{
+    color:red;
+}
+
+.product .box_container .box h3{
+    font-family: Russo One;
+    font-size: 33px;
+    letter-spacing: 2px;
+}
+
+.product .box_container .box .Stars{
+    margin-top: -1.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 18px;
+    color:#d0b30d;
+
+}
+
+.product .box_container .box .price{
+    font-family: Bungee;
+    font-size: 21px;
+    color:#161515;   
+
+}
+
+.product .box_container .box .Avaliability .badge_Avaliable{
+    background-color: #DDE4FF;
+    padding: 5px 12px; 
+    color:#5372F0;
+    font-size: 17px;
+    font-weight: 500;
+    font-family: Poppins;
+    width: fit-content;
+    border-radius: 20px;    
+    margin-left: 7rem;
+    border: 2px solid #5372F0;
+}
+
+.product .box_container .box .Avaliability .badge_NOT{
+    background-color: #FFE3D2;
+    padding: 5px 15px; 
+    color:#B25A2B;
+    font-size: 17px;
+    font-weight: 500;
+    font-family: Poppins;
+    width: fit-content;
+    border-radius: 20px;    
+    margin-left: 6rem;
+    border: 2px solid #B25A2B;
+}
+
+/* ============================================== */
+
+.Contact{
+    background-color: #ECDDEF;
+    border-radius: 20px;
+}
+
+.Contact form{
+    text-align: center;
+    padding:2rem;
+    border:3px solid black;
+    border-radius: 15px;
+    box-shadow: 0 10px 10px #00000033;
+    background-color:#f1e2d9;
+}
+
+.Contact form .input_box{
+    display:flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.Contact form .input_box input, .Contact form textarea{
+    text-align: center;
+    padding: 3px;
+    font-size: 19px;
+    border-radius: 15px;
+    background: white;
+    font-family: Russo One;
+    font-weight: 300;
+    text-transform: none;
+    margin: 1rem 0;
+    border: 2px solid black;
+    width: 49%;
+}
+
+.Contact form textarea{
+    height:15rem;
+    resize: none;
+    width:100%;
+
+}
+
+.Contact .heading{
+    margin-top: -0.5rem;
+    margin-bottom: 2rem;
+    font-family: Bungee;
+    font-size: 50px;
+    font-weight: 200;
+    font-style: italic;
+    margin-left: 34rem;
+    background: linear-gradient(90deg,#c7ac24,#15df8e,#E05915);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+
+.Contact form .Send{
+    font-size: 20px;
+    background: none;
+    border:3px solid #15df8e;
+    border-radius: 50px;
+    color: aliceblue;
+    text-decoration: none;
+    font-family: Bungee;
+    padding:10px 25px;
+    cursor: pointer;
+    transition: color 0.4s linear;
+    position: relative;
+    color: black;
+    z-index: 2; 
+    transition:  0.5s ease-in-out;
+}
+
+.Contact form .Send:hover{
+    box-shadow: 1px 1px 25px 1px #15df8e;
+    transform: scale(1.1);
+}
+
+/* =================================== */
+
+footer{
+    height:200px;
+    display:flex;
+    flex-wrap: wrap;    
+    padding:60px 10%;
+}
+
+ul{
+    list-style: none;
+}
+
+.footer-col{
+    width:25%;
+}
+
+.footer-col h3{
+    color: black;
+    font-family: Bungee;
+    position: relative;
+    margin-bottom: 35px;
+    font-weight: bolder;
+    font-size: 28px;
+}
+
+.footer-col h3::before{
+    content: "";
+    position:absolute;
+    left:0;
+    bottom:-12px;
+    background:linear-gradient(45deg,#c7ac24,#15df8e,#E05915);
+    height:3.5px;
+    width:55px;
+}
+
+.footer-col ul li{
+    margin-left: -40px;
+    font-size: 15px;
+}
+
+.footer-col a{
+    padding-bottom:100px;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: Russo One;
+    color:black;
+    transition: 0.5s ease-in-out;
+}
+
+
+
+
+ul li:not(:last-child){
+    margin-bottom: 10px;
+}
+
+.Follow_Us h3{
+    color: black;
+    font-family: Bungee;
+    position: relative;
+    margin-bottom: 40px;
+    font-weight: bolder;
+    font-size: 28px;
+}
+
+.Follow_Us h3::before{
+    content: "";
+    position:absolute;
+    left:0;
+    bottom:-12px;
+    background:linear-gradient(45deg,#c7ac24,#15df8e,#E05915);
+    height:3.5px;
+    width:55px;
+}
+
+.Follow_Us a{
+    margin-left: -100px;
+    display:inline-block;
+    height:50px;
+    width:50px;
+    font-weight: bolder;
+    color:white;
+    background-color: black;
+    margin: 0 8px 8px 0;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 50%;
+    transition: 0.5s ease-in-out;
+}
+
+.Follow_Us a:hover{
+    transform: scale(1.1);
+    background:linear-gradient(45deg,#c7ac24,#15df8e,#E05915);
+}
+
+.ending p{
+    font-size: 15px;
+    color:#a19999;
+    font-family: Poppins;
+    margin-top: 100px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

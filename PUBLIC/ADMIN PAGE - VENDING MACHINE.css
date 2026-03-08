@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    min-width: 100vh;
+    background-color: #efecdd;
+    color:black;
+    display:grid;   
+    grid-template-columns: auto 1fr;
+}
+
+#sidebar{
+    box-sizing: border-box;
+    height:100vh;
+    width:260px;
+    padding: 5px 1em;
+    border-radius: 5px;
+    background-color: #15df8e;
+    border-right: 2px solid #15df8e;
+    position: sticky;
+    top:0;
+    align-self: start;
+    transition: 300ms ease-in-out;
+    overflow: hidden;
+}
+
+#sidebar ul li .Company_Name{
+    letter-spacing: 1px;
+    color:black;
+    font-family: Russo One;
+    padding-top: 23px;
+    padding-left: 5px;
+}
+
+
+#sidebar img{
+    margin-top: 10px;
+    margin-left: -100000000px;
+    width:60px;
+    height:60px;
+}
+
+#sidebar > ul > li:first-child{
+    display:flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+
+#sidebar ul .sub-menu li.Active a {
+    color: #8E15DF;
+}
+
+#sidebar ul .sub-menu li.Active a svg {
+    fill: #8E15DF;
+}
+
+
+
+#sidebar ul{
+    list-style: none;
+}
+
+
+#sidebar a{
+    border-radius: .5em;
+    padding: .85rem;
+    text-decoration: none;
+    color:black;
+    font-family: Russo One;
+    display:flex;
+    gap: 1em;
+    letter-spacing: 1px;
+
+}
+
+#sidebar .Drop_Down_Button{
+    border-radius: .5em;
+    padding: .85rem;
+    text-decoration: none;
+    color:black;
+    font-family: Russo One;
+    display:flex;
+    gap: 1em;
+}
+
+.Drop_Down_Button{
+    width:100%;
+    text-align: left;
+    background: none;
+    border:none;
+    font:inherit;
+    cursor:pointer
+}
+
+#sidebar svg{
+    fill:black;
+    flex-shrink: 0;
+}
+
+#sidebar a span{
+    flex-grow: 1;
+}
+
+#sidebar a:hover{
+    background-color: white;
+}
+
+#sidebar .Drop_Down_Button span{
+    flex-grow: 1;
+}
+
+#sidebar .Drop_Down_Button:hover{
+    background-color: white;
+}
+
+#sidebar .sub-menu{
+    display:grid;
+    grid-template-rows: 0fr;
+    transition: 0.4s ease-in-out;
+}
+
+#sidebar .sub-menu.show{
+    grid-template-rows: 1fr;
+}
+
+
+.Drop_Down_Button svg{
+    transition: 0.5s ease-in-out;
+}
+
+.rotate svg:last-child{
+    rotate:180deg;
+}
+
+
+#sidebar .sub-menu a{
+    padding-left: 2em;
+}
+
+#toggle-btn{
+    margin-left: auto;
+    padding:1em;
+    border:none;
+    border-radius: 5px;
+    background: none;
+    cursor: pointer;
+    
+}
+
+#toggle-btn:hover{
+    background-color: white;
+}
+
+#toggle-btn svg{
+    transition: rotate 150ms ease ;
+}
+
+
+main{
+    padding:5px;
+}
+
+main .BRUH{
+    margin-top: 25px;
+    font-family: Poppins;
+    font-size: 45px;
+    color:black;
+    width:100%;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+
+.Content_Table{
+    border-collapse: collapse;
+    margin:25px 0;
+    font-size: 25px;
+    min-width: 100%;
+    font-family: Poppins;
+    font-weight: 600;
+
+}
+
+.Content_Table thead tr{
+    background-color: #009879;
+    color:white;
+    text-align: left;
+}
+
+.Content_Table td{
+    padding:12px 15px;
+}
+
+.Content_Table th{
+    padding:12px 15px;
+}
+
+.Content_Table tbody tr{
+    border-bottom: 1px solid #dddddd;
+}
+
+.Content_Table tbody tr:nth-of-type(even){
+    background-color: #f3f3f3;
+}
+
+.Content_Table tbody tr:last-of-type {
+    border-bottom: 2px solid #009879;
+    
+}
+
+.Action{
+    margin-left: 30px;
+    padding:3px;
+    width:35px;
+    height:35px;
+
+}
+
+.Content_Table tr td{
+    font-size: 16px;
+    font-family: Poppins;
+}
+
+.Content_Table tr td button{
+    text-decoration: none;
+    background: none;
+    border:none
+
+}
+
+.Content_Table tr td button:hover{
+    cursor:pointer;
+    transform:scale(1.3)
+}
+
+.Error .content3 {
+    border: 2px solid black;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    position: fixed;
+    top: 43%;
+    left: 56%;
+    transform: translate(-50%, -50%);
+    background: white;
+    width: 500px;
+    height: 500px;
+    z-index: 2;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.Error.Hidden .content3 {
+    display: none;
+}
+
+.Error .content3 h1{
+    font-family: Russo One;
+    font-size: 35px;
+    width:100%;
+    text-align: center;
+
+}
+
+.Error .content3 .CloseButton {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    width: 50px;
+    height: 50px;
+    background: red;
+    color: white;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 30%;
+}
+
+.Error .content3 .CloseButton:hover{
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+#Error_Message{
+    width:100%;
+    text-align: center;
+    margin-top: 60px;
+    font-family: Russo One;
+    font-size: 25px;
+}
+
+#ERROR_BRUH{
+    width:100%;
+    text-align: center;
+    margin-top: 60px;
+    font-family: poppins;
+    font-size: 22px;
+
+}

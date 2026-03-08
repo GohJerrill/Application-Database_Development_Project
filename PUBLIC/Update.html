@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="LOGO.png">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Russo+One&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update</title>
+    <link rel="stylesheet" href="Update.css">
+    <script src = "Admin.js"></script>
+</head>
+
+<body onload="Loaditems()">
+
+    <div class  = "Popup3" id = "Popup3">
+
+        <div class = "Overlay3"></div>
+    
+        <div class = "content3">
+            
+            
+            <a href = "ADMIN PAGE - ITEMS.html" class = "CloseButton3">&times;</a>
+            
+    
+            <h1>Edit Items</h1>
+    
+            <form class = "Edit3" id = "EditItemsForm" method = "post" onsubmit="UpdateItems();return false">
+    
+                <label class = "LabelItem" for = "ItemName">Item Name:</label><br>
+                <input class = "TextItem" type = "text" id = "ItemName" name = "item_name" maxlength="100" required placeholder="Enter Item Name Here"><br>
+    
+                <label class = "Item_Image" for = "ItemImage">Item Image:</label><br>
+                <input class = "text_Image" type = "text" id = "ItemImage" name = "item_image" maxlength="255" required placeholder="Enter Item Image Here"><br>
+    
+                <label class = "LabelPrice" for="Price">Price:</label>
+                <input class = "textPrice" type="number" id="Price" name="item_cost" step="0.01" min="0.01" required placeholder="Enter Price (e.g., 3.69)">
+    
+                <div class = "Wrap">
+    
+                    <div class = "Input_Box">
+                        <label class = "LabelAvailibility" for="Availability">Availability:</label><br>
+                        <input class = "TextAvailability" type="number" id="Availability" name="availability" min="0" max="1" required placeholder="Enter 0 or 1">
+                    </div>
+                    
+                    <div class = "Input_Box">
+                        <label class = "Label_Quantity "for="Quantity">Quantity: </label><br>
+                        <input class = "TextQuantity" type="number" id="Quantity" name="item_quantity" min="0" step="1" required placeholder="Enter Item Quantity">
+                    </div>
+    
+                </div>
+    
+                
+                <button class = "ImFAT3 Hover3" type ="submit">Edit Now!</button>
+    
+    
+            </form>
+    
+            
+    
+        </div>
+    
+    </div>
+
+
+    <script>
+        
+        const priceInput = document.getElementById('Price');
+        priceInput.addEventListener('input', function(event) {
+            let value = event.target.value;
+            if (isNaN(value)) {
+                event.target.value = '';
+                return;
+            }
+
+            if (value.indexOf('.') !== -1 && value.split('.')[1].length > 2) {
+                event.target.value = parseFloat(value).toFixed(2);
+            }
+        });
+
+
+        const quantityInput = document.getElementById('Quantity');
+        quantityInput.addEventListener('input', function(event){
+            let value = event.target.value;
+            if (isNaN(value)) {
+                event.target.value = '';
+                return;
+            }
+            event.target.value = Math.floor(value);
+            
+        })
+
+    </script>
+    
+</body>
+
+
+</html>
+
+

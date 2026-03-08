@@ -1,0 +1,800 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    min-width: 100vh;
+    background-color: #efecdd;
+    color:black;
+    display:grid;   
+    grid-template-columns: auto 1fr;
+}
+
+#sidebar{
+    box-sizing: border-box;
+    height:100vh;
+    width:260px;
+    padding: 5px 1em;
+    border-radius: 5px;
+    background-color: #15df8e;
+    border-right: 2px solid #15df8e;
+    position: sticky;
+    top:0;
+    align-self: start;
+    transition: 300ms ease-in-out;
+    overflow: hidden;
+}
+
+#sidebar ul li .Company_Name{
+    letter-spacing: 1px;
+    color:black;
+    font-family: Russo One;
+    padding-top: 23px;
+    padding-left: 5px;
+}
+
+
+#sidebar img{
+    margin-top: 10px;
+    margin-left: -100000000px;
+    width:60px;
+    height:60px;
+}
+
+#sidebar > ul > li:first-child{
+    display:flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+
+#sidebar ul li.Active a{
+    color: #8E15DF;
+
+    svg {
+        fill: #8E15DF;
+    }
+
+}
+
+
+#sidebar ul{
+    list-style: none;
+}
+
+
+#sidebar a{
+    border-radius: .5em;
+    padding: .85rem;
+    text-decoration: none;
+    color:black;
+    font-family: Russo One;
+    display:flex;
+    gap: 1em;
+    letter-spacing: 1px;
+
+}
+
+#sidebar .Drop_Down_Button{
+    border-radius: .5em;
+    padding: .85rem;
+    text-decoration: none;
+    color:black;
+    font-family: Russo One;
+    display:flex;
+    gap: 1em;
+}
+
+.Drop_Down_Button{
+    width:100%;
+    text-align: left;
+    background: none;
+    border:none;
+    font:inherit;
+    cursor:pointer
+}
+
+#sidebar svg{
+    fill:black;
+    flex-shrink: 0;
+}
+
+#sidebar a span{
+    flex-grow: 1;
+}
+
+#sidebar a:hover{
+    background-color: white;
+}
+
+#sidebar .Drop_Down_Button span{
+    flex-grow: 1;
+}
+
+#sidebar .Drop_Down_Button:hover{
+    background-color: white;
+}
+
+#sidebar .sub-menu{
+    display:grid;
+    grid-template-rows: 0fr;
+    transition: 0.4s ease-in-out;
+
+
+
+    > div{
+        overflow:hidden;
+    }
+}
+
+#sidebar .sub-menu.show{
+    grid-template-rows: 1fr;
+}
+
+
+.Drop_Down_Button svg{
+    transition: 0.5s ease-in-out;
+}
+
+.rotate svg:last-child{
+    rotate:180deg;
+}
+
+
+#sidebar .sub-menu a{
+    padding-left: 2em;
+}
+
+#toggle-btn{
+    margin-left: auto;
+    padding:1em;
+    border:none;
+    border-radius: 5px;
+    background: none;
+    cursor: pointer;
+    
+}
+
+#toggle-btn:hover{
+    background-color: white;
+}
+
+#toggle-btn svg{
+    transition: rotate 150ms ease ;
+}
+
+
+main .BRUH{
+    margin-top: 25px;
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 45px;
+    color:black;
+    width:100%;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+main .Items{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(350px,auto));
+    grid-gap:50px;
+    margin:50px auto;
+    max-width: 1240px;
+    padding: 20px;
+}
+
+.Products{
+    padding:15px;
+    border:2px solid black;
+    box-shadow: 12px 12px 2px 1px #00000033;
+    flex: 1 1 20rem;
+    border-radius: 2.5rem;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.Products img{
+    margin-left: 56px;
+    width:220px;
+    height:170px;
+    display:block;
+}
+
+.Products .Title{
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    font-family: Russo One;
+    font-size: 23px;
+    text-transform: uppercase;
+}
+
+.Products .Quantity{
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 20px;
+    font-family: Russo One;
+    font-size: 23px;
+    text-transform: uppercase;
+
+}
+
+.Products .Delete{
+    position: absolute;
+    top: 11px;
+    margin-left: 1px;
+    height: 50px;
+    width: 50px;
+}
+
+.Products .Edit{
+    position: absolute;
+    top: 70px;
+    margin-left: -11px;
+    height: 59px;
+    width: 59px;
+}
+
+.Products .Edit:hover{
+    transform: scale(1.2);
+}
+
+.Products .Price{
+    text-align: center;
+    font-weight: bolder;
+    color:black;
+    padding-top:30px;
+    font-family: Bungee;
+    font-size: 25px; 
+}
+
+.Products .Style .available,
+.Products .Style .not-available {
+    margin-top: 10px;
+    padding: 5px 10px;
+    font-size: 17px;
+    font-weight: 500;
+    font-family: Poppins;
+    border-radius: 20px;
+    border: 2px solid;
+    text-align: center;
+}
+  
+.Products .Style .available {
+    background-color: #DDE4FF;
+    color: #5372F0;
+}
+
+.Products .Style .not-available {
+    background-color: #FFE3D2;
+    color: #B25A2B;
+}
+
+
+.BRUH2{
+    display:flex;
+}
+
+.BRUH2 .Add{
+    margin-top: 23.2px;
+    margin-right: 10px;
+    width:65px;
+    height:65px;
+}
+
+.BRUH2 button{
+    text-decoration: none;
+    background: none;
+    border:none
+
+}
+
+.BRUH2 .Add:hover{
+    cursor:pointer;
+    transform:scale(1.3)
+}
+
+
+
+.Popup .Overlay{
+    position:fixed;
+    top:0px;
+    left:0px;
+    width:100vw;
+    height:100vh;
+    background: rgba(0,0,0,0.7);
+    z-index:1;
+    display:none
+}
+
+
+.Popup2 .Overlay2{
+    position:fixed;
+    top:0px;
+    left:0px;
+    width:100vw;
+    height:100vh;
+    background: rgba(0,0,0,0.7);
+    z-index:1;
+    display:none
+}
+
+.Popup2 .content2{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%) scale(0);
+    background:white;
+    width:400px;
+    height:250px;
+    z-index: 2;
+    padding:20px;
+    border-radius: 20px;
+
+}
+
+.content2 h1{
+    font-family: Russo One;
+    font-size: 35px;
+    width:100%;
+    text-align: center;
+}
+
+.content2 p{
+    font-family: Poppins;
+    font-size: 20px;
+    width:100%;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.content2 .Flex{
+    margin-left: 100px;
+    margin-top: 50px;
+    display:flex;
+
+}
+
+.content2 .Cancel:hover{
+    cursor:pointer
+
+}
+
+.Products .Delete:hover{
+    transform: scale(1.2);
+
+}
+
+.Popup2.active2 .Overlay2{
+    display:block;
+
+}
+
+.Popup2.active2 .content2{
+    transform: translate(-50%,-50%) scale(1);
+    transition: all 100ms ease-in-out;
+
+}
+
+/******/
+
+.content2 .Cancel{
+    font-size: 20px;
+    background: none;
+    border:3px solid black;
+    background-color: black;
+    border-radius: 50px;
+    color: aliceblue;
+    text-decoration: none;
+    font-family: Bungee;
+    padding:10px 35px;
+    cursor: pointer;
+    transition: color 0.4s linear;
+    position: relative;
+    margin-left: -75px;
+
+}
+
+
+
+.content2 .ImFAT2{
+    font-size: 20px;
+    background: none;
+    border:3px solid red;
+    border-radius: 50px;
+    color: aliceblue;
+    text-decoration: none;
+    font-family: Bungee;
+    padding:10px 35px;
+    cursor: pointer;
+    transition: color 0.4s linear;
+    position: relative;
+    color: black;
+    margin-left: 30px;
+}
+
+
+
+
+.content2 .ImFAT2:hover{
+    color: white;
+    box-shadow: 1px 1px 25px 1px red;
+}
+
+
+.content2 .ImFAT2::before{
+    content: "";
+    border-radius: 50px;  
+    position: absolute;
+    top: 10px;
+    left: 220px;
+    height: 55px;
+    width: 55px;
+    position:absolute;
+    left:0;
+    top: 0;
+    width: 100%;
+    height:100%;
+    background: red;
+    z-index: -1;
+    transition: transform 0.5s;
+    transform-origin: 0 0;
+    transition-timing-function: cubic-bezier(1.5, 5, 5, 1.5);
+}
+
+*
+
+.content2 .Hover2::before{
+    transform: scaleX(0);
+}
+
+
+.content2 .Hover2:hover::before{
+    transform: scaleX(1);
+}
+
+/********/
+
+.Popup .content{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%) scale(0);
+    background:white;
+    width:600px;
+    height:550px;
+    z-index: 2;
+    padding:20px;
+    border-radius: 20px;
+}
+
+.Popup .CloseButton{
+    position:absolute;
+    right:20px;
+    top:20px;
+    width:50px;
+    height:50px;
+    background:red;
+    color:white;
+    font-size:50px;
+    font-weight: 600;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 30%;
+}
+
+.content h1{
+    font-family: Russo One;
+    letter-spacing: 2px;
+    font-size:35px;
+    margin-top: 10px;
+    margin-bottom: 35px;
+    width: 100%;
+    text-align: center;
+}
+
+
+.Popup .CloseButton:hover{
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+.Popup .CloseButton:hover{
+    cursor:pointer
+}
+
+.Popup.active .Overlay{
+    display:block;
+
+}
+
+.Popup.active .content{
+    transform: translate(-50%,-50%) scale(1);
+    transition: all 100ms ease-in-out;
+
+}
+
+
+
+.content .Form .LabelItem{
+    font-family: Russo One;
+    font-size: 23px;
+    padding-left: 17px;
+    padding-bottom: 200px;
+}
+
+
+.content .Form .TextItem{
+    width:95%;
+    margin-top: 10px;
+    margin-left:10px;
+    height:40px;
+    padding:3px 3px 3px 3px;
+    border:2px solid black;
+    border-radius: 10px;
+    font-family: Poppins;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.content .Form .Item_Image{
+    font-family: Russo One;
+    font-size: 23px;
+    padding-left: 17px;
+    padding-bottom: 200px;
+}
+
+.content .Form .text_Image{
+    width:95%;
+    margin-top: 10px;
+    margin-left:10px;
+    height:40px;
+    padding:3px 3px 3px 3px;
+    border:2px solid black;
+    border-radius: 10px;
+    font-family: Poppins;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.content .Form .Wrap{
+    display:flex;
+    flex-wrap: wrap;
+}
+
+.content .Form .Wrap .Input_Box{
+    width: calc(100%/2 - 20px);
+}
+
+
+.content .Form .Wrap .Input_Box .LabelAvailibility{
+    font-family: Russo One;
+    font-size: 20px;
+    padding-left: 75px;
+
+}
+
+.content .Form .Wrap .Input_Box .Label_Quantity{
+    font-family: Russo One;
+    font-size: 20px;
+    padding-left: 90px;
+
+}
+
+.content .Form .Wrap .Input_Box .TextQuantity{
+    width:70%;
+    margin-top: 5px;
+    margin-left:40px;
+    height:25px;
+    padding:3px 3px 3px 3px;
+    border:2px solid black;
+    border-radius: 10px;
+    font-family: Poppins;
+    font-size: 15px;
+    margin-bottom: 10px;
+
+
+}
+
+
+
+
+.content .Form .Wrap .Input_Box .TextAvailability{
+    width:70%;
+    margin-top: 5px;
+    margin-left:40px;
+    height:25px;
+    padding:3px 3px 3px 3px;
+    border:2px solid black;
+    border-radius: 10px;
+    font-family: Poppins;
+    font-size: 15px;
+    margin-bottom: 10px;
+
+}
+
+.content .Form .LabelPrice{
+    font-family: Russo One;
+    font-size: 23px;
+    padding-left: 17px;
+    padding-bottom: 200px;
+}
+
+
+
+.content .Form .textPrice{
+    width:95%;
+    margin-top: 10px;
+    margin-left:10px;
+    height:40px;
+    padding:3px 3px 3px 3px;
+    border:2px solid black;
+    border-radius: 10px;
+    font-family: Poppins;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.content .Form .ImFAT{
+    font-size: 20px;
+    background: none;
+    border:3px solid #15df8e;
+    border-radius: 50px;
+    color: black;
+    text-decoration: none;
+    font-family: Bungee;
+    padding:10px 25px;
+    cursor: pointer;
+    transition: color 0.4s linear;
+    position: relative;
+    color: black;
+    z-index: 2;
+    margin-left: 12rem;
+    transition: 0.5s ease-in-out;
+    margin-top: 30px;
+
+
+}
+
+.content .Form .ImFAT:hover{
+    color: black;
+    box-shadow: 1px 1px 25px 1px #15df8e;
+}
+
+
+.content .Form .ImFAT{
+    font-size: 20px;
+    background: none;
+    border:3px solid #15df8e;
+    border-radius: 50px;
+    color: aliceblue;
+    text-decoration: none;
+    font-family: Bungee;
+    padding:10px 25px;
+    cursor: pointer;
+    transition: color 0.4s linear;
+    position: relative;
+    color: black;
+}
+
+
+
+
+.content .Form .ImFAT:hover{
+    color: white;
+    box-shadow: 1px 1px 25px 1px #15df8e;
+}
+
+
+.content .Form .ImFAT::before{
+    content: "";
+    border-radius: 50px;  position: absolute;
+    top: 10px;
+    left: 220px;
+    height: 55px;
+    width: 55px;
+    position:absolute;
+    left:0;
+    top: 0;
+    width: 100%;
+    height:100%;
+    background: #15df8e;
+    z-index: -1;
+    transition: transform 0.5s;
+    transform-origin: 0 0;
+    transition-timing-function: cubic-bezier(1.5, 5, 5, 1.5);
+}
+
+*
+
+.content .Form .Hover::before{
+    transform: scaleX(0);
+}
+
+
+.content .Form .Hover:hover::before{
+    transform: scaleX(1);
+}
+
+
+/* =======ERROR_Codes=========== */
+
+.Error .content3 {
+    border: 2px solid black;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    position: fixed;
+    top: 43%;
+    left: 56%;
+    transform: translate(-50%, -50%);
+    background: white;
+    width: 500px;
+    height: 500px;
+    z-index: 2;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.Error.Hidden .content3 {
+    display: none;
+}
+
+.Error .content3 h1{
+    font-family: Russo One;
+    font-size: 35px;
+    width:100%;
+    text-align: center;
+
+}
+
+.Error .content3 .CloseButton {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    width: 50px;
+    height: 50px;
+    background: red;
+    color: white;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 50px;
+    text-align: center;
+    border-radius: 30%;
+}
+
+.Error .content3 .CloseButton:hover{
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+#Error_Message{
+    width:100%;
+    text-align: center;
+    margin-top: 60px;
+    font-family: Russo One;
+    font-size: 25px;
+}
+
+#ERROR_BRUH{
+    width:100%;
+    text-align: center;
+    margin-top: 60px;
+    font-family: poppins;
+    font-size: 22px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    min-width: 100vh;
+    background-color: #efecdd;
+    color:black;
+    display:grid;   
+    grid-template-columns: auto 1fr;
+}
+
+#sidebar{
+    box-sizing: border-box;
+    height:100vh;
+    width:260px;
+    padding: 5px 1em;
+    border-radius: 5px;
+    background-color: #15df8e;
+    border-right: 2px solid #15df8e;
+    position: sticky;
+    top:0;
+    align-self: start;
+    transition: 300ms ease-in-out;
+    overflow: hidden;
+}
+
+#sidebar ul li .Company_Name{
+    letter-spacing: 1px;
+    color:black;
+    font-family: Russo One;
+    padding-top: 23px;
+    padding-left: 5px;
+}
+
+
+#sidebar img{
+    margin-top: 10px;
+    margin-left: -100000000px;
+    width:60px;
+    height:60px;
+}
+
+#sidebar > ul > li:first-child{
+    display:flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+}
+
+#sidebar ul .sub-menu li.Active a {
+    color: #8E15DF;
+}
+
+#sidebar ul .sub-menu li.Active a svg {
+    fill: #8E15DF;
+}
+
+
+
+#sidebar ul{
+    list-style: none;
+}
+
+
+#sidebar a{
+    border-radius: .5em;
+    padding: .85rem;
+    text-decoration: none;
+    color:black;
+    font-family: Russo One;
+    display:flex;
+    gap: 1em;
+    letter-spacing: 1px;
+
+}
+
+#sidebar .Drop_Down_Button{
+    border-radius: .5em;
+    padding: .85rem;
+    text-decoration: none;
+    color:black;
+    font-family: Russo One;
+    display:flex;
+    gap: 1em;
+}
+
+.Drop_Down_Button{
+    width:100%;
+    text-align: left;
+    background: none;
+    border:none;
+    font:inherit;
+    cursor:pointer
+}
+
+#sidebar svg{
+    fill:black;
+    flex-shrink: 0;
+}
+
+#sidebar a span{
+    flex-grow: 1;
+}
+
+#sidebar a:hover{
+    background-color: white;
+}
+
+#sidebar .Drop_Down_Button span{
+    flex-grow: 1;
+}
+
+#sidebar .Drop_Down_Button:hover{
+    background-color: white;
+}
+
+#sidebar .sub-menu{
+    display:grid;
+    grid-template-rows: 0fr;
+    transition: 0.4s ease-in-out;
+}
+
+#sidebar .sub-menu.show{
+    grid-template-rows: 1fr;
+}
+
+
+.Drop_Down_Button svg{
+    transition: 0.5s ease-in-out;
+}
+
+.rotate svg:last-child{
+    rotate:180deg;
+}
+
+
+#sidebar .sub-menu a{
+    padding-left: 2em;
+}
+
+#toggle-btn{
+    margin-left: auto;
+    padding:1em;
+    border:none;
+    border-radius: 5px;
+    background: none;
+    cursor: pointer;
+    
+}
+
+#toggle-btn:hover{
+    background-color: white;
+}
+
+#toggle-btn svg{
+    transition: rotate 150ms ease ;
+}
+
+.BRUH{
+    width:100%;
+    text-align: center;
+    font-size: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
